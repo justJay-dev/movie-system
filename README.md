@@ -69,8 +69,11 @@ This project is designed to create an LLM-integrated system for movie-related ta
 
 -   For your convience, the Makefile includes targets for these operations as well:
     `make reset-enriched` # Resets enriched fields
+
     `make init-enrichment` # Initializes enrichment
+
     `make init-rag` # Initializes RAG database
+
     `make suggest` # Suggest movies based on a query
 
 ## API Endpoints
