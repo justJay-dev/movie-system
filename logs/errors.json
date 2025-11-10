@@ -1,0 +1,6 @@
+{"timestamp": "2025-11-10T16:56:03.058693", "location": "init-enriched-database", "message": "Movie ID 736 not found in original movies database."},
+{"timestamp": "2025-11-10T16:56:03.062321", "location": "init-enriched-database", "message": "Movie ID 1097 not found in original movies database."},
+{"timestamp": "2025-11-10T16:56:03.064978", "location": "init-enriched-database", "message": "Movie ID 4848 not found in original movies database."},
+{"timestamp": "2025-11-10T16:56:13.042474", "location": "enrich-movies", "message": "Error enriching movie ID 17"},
+{"timestamp": "2025-11-10T16:56:16.437486", "location": "generate-markdown", "message": "Error generating markdown for movie ID 17"},
+{"timestamp": "2025-11-10T16:56:16.709582", "location": "enrich-movies", "message": "Error enriching movie ID 24"},
